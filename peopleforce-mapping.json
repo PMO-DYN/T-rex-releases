@@ -66,10 +66,22 @@
     "activa_checklist_ooo": true
   },
   {
+    "id": 65026,
+    "name": "Feriado Local",
+    "trex_type": "Feriado",
+    "activa_checklist_ooo": true
+  },
+  {
     "id": 60904,
     "name": "Feriado trabajado",
     "trex_type": "__ignore__",
     "activa_checklist_ooo": false
+  },
+  {
+    "id": 64777,
+    "name": "Fin de año",
+    "trex_type": "Feriado",
+    "activa_checklist_ooo": true
   },
   {
     "id": 58103,
